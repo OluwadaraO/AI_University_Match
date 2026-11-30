@@ -1,0 +1,79 @@
+[
+  {
+    "university_name": "Western Kentucky University",
+    "tuition": {
+      "annual_tuition": 27648,
+      "currency": "USD",
+      "academic_year": "2026-2027",
+      "source_title": "WKU Tuition and Fees 2026-2027",
+      "source_url": "https://www.wku.edu/billing/tuition_fees_2627.php",
+      "verified_date": "2026-11-28",
+      "evidence_text": "Full-time international undergraduate base tuition is $13,824 per semester. Annual base tuition is calculated using two semesters. Additional fees may apply."
+    },
+    "scholarships": [
+      {
+        "name": "Tuition Incentive Program International (TIPI)",
+        "scholarship_type": "merit",
+        "coverage_type": "variable",
+        "annual_amount": null,
+        "currency": "USD",
+        "international_eligible": true,
+        "eligibility_requirements": "Available to eligible undergraduate F-1 students from Africa and other listed regions. Awards depend on secondary-school GPA converted to the US scale. Fully online programs are excluded.",
+        "application_required": false,
+        "renewable": null,
+        "application_deadline": null,
+        "academic_year": "UNSPECIFIED",
+        "source_title": "WKU TIPI Scholarship",
+        "source_url": "https://www.wku.edu/international/tipi/",
+        "verified_date": "2026-11-28",
+        "evidence_text": "Academic tuition incentives are offered to eligible international undergraduates for up to eight semesters. Award amounts depend on academic performance. No separate scholarship application is required."
+      }
+    ]
+  },
+  {
+    "university_name": "West Virginia University",
+    "tuition": null,
+    "scholarships": [
+      {
+        "name": "Global Affairs International Merit Scholarship",
+        "scholarship_type": "merit",
+        "coverage_type": "variable",
+        "annual_amount": null,
+        "currency": "USD",
+        "international_eligible": true,
+        "eligibility_requirements": "Unconditional admission, first-time undergraduate freshman status, full-time enrollment, F-1 or J-1 status, and qualification for a freshman scholarship.",
+        "application_required": true,
+        "renewable": true,
+        "application_deadline": "2026-04-17",
+        "academic_year": "2026-2027",
+        "source_title": "WVU Global Affairs Merit Awards",
+        "source_url": "https://isss.wvu.edu/students-services/scholarships/global",
+        "verified_date": "2026-11-28",
+        "evidence_text": "Published 2026 award levels are $4,000, $6,000 and $8,000 annually. Renewal requires a 2.75 GPA and 30 credits each academic year. The published priority deadline has passed; future availability is unconfirmed."
+      }
+    ]
+  },
+  {
+    "university_name": "University of Illinois Urbana-Champaign",
+    "tuition": null,
+    "scholarships": [
+      {
+        "name": "Grainger Engineering First-Year Merit Scholarships",
+        "scholarship_type": "merit",
+        "coverage_type": "variable",
+        "annual_amount": null,
+        "currency": "USD",
+        "international_eligible": true,
+        "eligibility_requirements": "Limited awards are available to first-year international engineering students. Evaluation considers academic performance, coursework rigor and other application factors.",
+        "application_required": false,
+        "renewable": null,
+        "application_deadline": null,
+        "academic_year": "UNSPECIFIED",
+        "source_title": "Grainger College of Engineering Scholarship FAQs",
+        "source_url": "https://grainger.illinois.edu/academics/undergraduate/aid/scholarship-faqs",
+        "verified_date": "2026-11-28",
+        "evidence_text": "Some first-year engineering scholarships are available to international students. Incoming freshmen are considered through their admission applications. Individual award values and availability vary."
+      }
+    ]
+  }
+]

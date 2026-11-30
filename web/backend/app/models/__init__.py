@@ -8,3 +8,7 @@ from app.models.admission_requirement import AdmissionRequirement
 from app.models.admission_subject_requirement import AdmissionSubjectRequirement
 from app.models.admission_source import AdmissionSource
 from app.models.user import User
+from app.models.student_preference import StudentPreference
+from app.models.university_tuition import UniversityTuition
+from app.models.scholarship import Scholarship
+from app.models.saved_search import SavedSearch

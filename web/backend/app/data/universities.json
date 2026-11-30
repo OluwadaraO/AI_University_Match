@@ -2,6 +2,8 @@
   {
     "name": "University of Illinois Urbana-Champaign",
     "country": "United States",
+    "state": "Illinois",
+    "region": "Midwest",
     "programs": [
       "Computer Science"
     ]
@@ -9,6 +11,8 @@
   {
     "name": "West Virginia University",
     "country": "United States",
+    "state": "West Virginia",
+    "region": "South",
     "programs": [
       "Computer Science"
     ]
@@ -16,6 +20,8 @@
   {
     "name": "Western Kentucky University",
     "country": "United States",
+    "state": "Kentucky",
+    "region": "South",
     "programs": [
       "Computer Science"
     ]

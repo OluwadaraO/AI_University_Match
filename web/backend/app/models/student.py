@@ -57,3 +57,10 @@ class Student(Base):
         back_populates="student",
         cascade="all, delete-orphan",
     )
+
+    preferences = relationship(
+        "StudentPreference",
+        back_populates="student",
+        uselist=False,
+        cascade="all, delete-orphan",
+    )

@@ -1,0 +1,93 @@
+(.venv) PS C:\Users\daras\Documents\AI_University_Match_For_Students\web\backend> python -m app.experiments.test_ai_baseline
+AI METHOD 1: BASIC LLM BASELINE
+==================================================
+Student country: Nigeria
+Credential: WAEC
+Results: ['Mathematics: A1']
+University: University of Illinois Urbana-Champaign
+Program: Computer Science
+
+BASELINE AI RESPONSE
+--------------------------------------------------
+**No – a single A1 in Mathematics is not sufficient to satisfy UIUC’s admission criteria for Computer Science.**
+
+**Why:**
+1. **Broad academic record required** – UIUC expects a strong overall high‑school performance (typically several A‑level grades in core subjects such as Mathematics, Physics, Chemistry, and English). One A1 in Math alone does not demonstrate the breadth of preparation they look for.
+2. **Standardized testing** – Applicants from Nigeria mustsubmit SAT or ACT scores (and usually a TOEFL/IELTS score for English proficiency). No such scores are mentioned.
+3. **Prerequisite coursework** – The Computer Science program expects completion of advanced math and science courses(e.g., calculus, physics) in addition to math. WAEC results for those subjects are not provided.
+
+**Conclusion:** Based on the information given, the students for the University of Illinois Urbana‑Champaign’s Computer Science program. Additional strong grades, standardized test scores, and English proficiency evidence would be needed.
+(.venv) PS C:\Users\daras\Documents\AI_University_Match_For_Students\web\backend> python -m app.experiments.test_ai_grounded
+AI METHOD 2: SOURCE-GROUNDED AI
+==================================================
+Student country: Nigeria
+Credential: WAEC
+Results: ['Mathematics: A1']
+University: University of Illinois Urbana-Champaign
+Program: Computer Science
+
+RETRIEVED REQUIREMENTS
+--------------------------------------------------
+Requirement ID: 2
+Requirement type: coursework
+Applicant country: Nigeria
+Credential type: General
+Minimum credits: None
+Minimum credit grade: None
+Minimum GPA: None
+GPA scale: None
+Minimum percentage: None
+Subject: Mathematics
+Requirement level: required
+Minimum grade: None
+Minimum years: 3.5
+Minimum course level: Trigonometry or higher
+Source title: UIUC First-Year Requirements
+Source URL: https://www.admissions.illinois.edu/first-year-requirements/
+Verified date: 2026-11-25
+Evidence: Applicants to Grainger College of Engineering majors must complete at least 3.5 years of mathematics, including trigonometry or a higher course level.
+Admission cycle: None
+
+GROUNDED AI RESPONSE
+--------------------------------------------------
+**Assessment**
+
+- **Requirement to meet:** Applicants to the Grainger College of Engineering (including Computer Science) must have completed **at least 3.5 years of mathematics**, and that coursework must include **trigonometry or a higher‑level course**.
+
+- **Student’s information:** The student’s credential is the Nigerian WAEC exam, with a reported **Mathematics grade of A1**.
+
+- **What can be verified:**  
+  - The student has a documented mathematics result (A1) from WAEC.  
+  - This satisfies the “subject: Mathematics” part of the requirement in the sense that a mathematics grade exists.
+
+- **What cannot be verified:**  
+  - **Number of years of mathematics study** – WAEC does not indicate how many years of math the student completed, so we cannot confirm the 3.5‑year minimum.  
+  - **Course level** – WAEC does not specify whether the mathematics curriculum included trigonometry or a higher‑level course, so we cannot confirm that component.  
+  - Because the requirement is expressed in terms of **coursework years and content**, and the only data provided is a single secondary‑school exam grade, we lack sufficient evidence to determine compliance.
+
+Given the available data, we **cannot determine** whether the student satisfies the UIUC mathematics coursework requirement. The status is **UNKNOWN** with respect to the 3.5‑year and trigonometry/higher‑level criteria.
+(.venv) PS C:\Users\daras\Documents\AI_University_Match_For_Students\web\backend> python -m app.experiments.test_recommendation_graph
+
+INITIAL ASSESSMENT:
+Evaluation Status: UNKNOWN  
+Explanation: The provided WAEC results show a high grade in Mathematics, but there is no information about the duration of the coursework or confirmation that the Mathematics course meets the required Trigonometry or higher level. Therefore, the admission evidence cannot be fully assessed.
+
+FINAL ASSESSMENT:
+Evaluation Status: UNKNOWN  
+Explanation: The provided WAEC results show a high grade in Mathematics, but there is no information about the duration of the coursework or confirmation that the Mathematics course meets the required Trigonometry or higher level. Therefore, the admission evidence cannot be fully assessed.
+
+WORKFLOW RESULTS:
+Verified: True
+Issues: []
+Error: None
+
+LangGraph workflow test passed!
+(.venv) PS C:\Users\daras\Documents\AI_University_Match_For_Students\web\backend> python -m app.experiments.test_graph_routing
+PASS: Successful initial generation
+PASS: Incorrect assessment corrected
+PASS: Maximum revision limit enforced
+PASS: API failure handled
+PASS: API failure during revision handled
+
+All 5 LangGraph routing tests passed!
+(.venv) PS C:\Users\daras\Documents\AI_University_Match_For_Students\web\backend> 

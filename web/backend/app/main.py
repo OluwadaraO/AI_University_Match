@@ -13,10 +13,15 @@ from app.models import (Student, AcademicCredential, AcademicResult,)
 from app.schemas import (StudentCreate, StudentResponse,  StudentUpdate, AcademicCredentialCreate, AcademicCredentialResponse,)
 from app.validators import validate_nigerian_credential
 from app.routers import auth_router
-
+from app.routers.preferences import router as preferences_router
 from app.routers.recommendations import (
     router as recommendations_router,
 )
+
+from app.routers.saved_searches import (
+    router as saved_searches_router,
+)
+
 from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI()
@@ -32,6 +37,8 @@ app.add_middleware(
 )
 app.include_router(auth_router)
 app.include_router(recommendations_router)
+app.include_router(preferences_router)
+app.include_router(saved_searches_router)
 
 @app.get("/")
 def root():

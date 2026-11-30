@@ -23,6 +23,15 @@ class University(Base):
         nullable=False,
         index=True,
     )
+    state = Column(
+        String,
+        nullable=True,
+    )
+
+    region = Column(
+        String,
+        nullable=True,
+    )
 
     programs = relationship(
         "Program",
@@ -32,6 +41,18 @@ class University(Base):
 
     admission_requirements = relationship(
         "AdmissionRequirement",
+        back_populates="university",
+        cascade="all, delete-orphan",
+    )
+
+    tuition_records = relationship(
+        "UniversityTuition",
+        back_populates="university",
+        cascade="all, delete-orphan",
+    )
+
+    scholarships = relationship(
+        "Scholarship",
         back_populates="university",
         cascade="all, delete-orphan",
     )

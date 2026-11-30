@@ -12,6 +12,7 @@ class UserRegister(BaseModel):
 class UserResponse(BaseModel):
     id: int
     email: EmailStr
+    onboarding_completed: bool
 
     model_config = ConfigDict(from_attributes=True)
 
@@ -24,3 +25,4 @@ class UserLogin(BaseModel):
 class TokenResponse(BaseModel):
     access_token: str
     token_type: str = "bearer"
+    onboarding_completed: bool

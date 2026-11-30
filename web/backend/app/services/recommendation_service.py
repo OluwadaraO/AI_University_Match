@@ -1,3 +1,15 @@
+import logging
+
+from types import SimpleNamespace
+
+from app.services.discovery_recommendation_service import (
+    generate_discovered_recommendations,
+)
+
+from app.schemas.student_preference import (
+    StudentPreferenceCreate,
+)
+
 from sqlalchemy.orm import Session, selectinload
 
 from app.models import (
@@ -23,13 +35,20 @@ from app.schemas.recommendation import (
     AggregateAssessmentResponse,
 )
 
-from app.services.ai_recommendation_service import (
-    enhance_recommendation,
-)
 
 from app.services.aggregate_matcher import (
     evaluate_aggregate_requirements,
 )
+
+from sqlalchemy import func
+
+from app.models.student_preference import StudentPreference
+
+from app.ai.workflows.multi_agent_graph import (
+    run_multi_agent_workflow,
+)
+
+logger = logging.getLogger(__name__)
 
 def get_student_waec_results(
     db: Session,
@@ -266,6 +285,8 @@ def evaluate_program(
         program_name=program.name,
         academic_status=academic_status,
         evaluated_requirements_status=evaluated_status,
+        university_state=university.state,
+        university_region=university.region,
         explanation=explanation,
         subject_assessments=assessments,
         requirements_complete=False,
@@ -279,10 +300,76 @@ def generate_recommendations(
     intended_major: str | None = None,
     use_ai: bool = True,
 ):
+
+    preferences = (
+        db.query(StudentPreference)
+        .filter(
+            StudentPreference.student_id == student.id
+        )
+        .first()
+    )
+
+    if intended_major and intended_major.strip():
+
+        intended_majors = [intended_major.strip()]
+
+        # Ensure an explicit major override also applies
+        # to preference matching.
+        preferences = SimpleNamespace(
+            intended_majors=intended_majors,
+            preferred_regions=(
+                preferences.preferred_regions
+                if preferences else []
+            ),
+            annual_tuition_budget=(
+                preferences.annual_tuition_budget
+                if preferences else None
+            ),
+            scholarship_preference=(
+                preferences.scholarship_preference
+                if preferences else "unsure"
+            ),
+            scholarship_types=(
+                preferences.scholarship_types
+                if preferences else []
+            ),
+        )
+
+    else:
+        intended_majors = (
+            preferences.intended_majors
+            if preferences else []
+        )
+
+    preferences_snapshot = StudentPreferenceCreate(
+        intended_majors=list(intended_majors),
+
+        preferred_regions=list(
+            preferences.preferred_regions
+            if preferences else []
+        ),
+
+        annual_tuition_budget=(
+            preferences.annual_tuition_budget
+            if preferences else None
+        ),
+
+        scholarship_preference=(
+            preferences.scholarship_preference
+            if preferences else "unsure"
+        ),
+
+        scholarship_types=list(
+            preferences.scholarship_types
+            if preferences else []
+        ),
+    )
+
     student_results = get_student_waec_results(
         db,
         student,
     )
+
     academic_results = [
         f"{result.subject}: {result.grade}"
         for result in student_results.values()
@@ -290,15 +377,25 @@ def generate_recommendations(
 
     query = (
         db.query(Program)
-        .options(selectinload(Program.university))
+        .options(
+            selectinload(Program.university)
+        )
         .join(University)
-        .filter(University.country == "United States")
+        .filter(
+            University.country == "United States"
+        )
     )
 
-    if intended_major:
+    if intended_majors:
+
+        selected_majors = [
+            major.strip().lower()
+            for major in intended_majors
+        ]
+
         query = query.filter(
-            Program.name.ilike(
-                f"%{intended_major.strip()}%"
+            func.lower(Program.name).in_(
+                selected_majors
             )
         )
 
@@ -306,7 +403,12 @@ def generate_recommendations(
 
     recommendations = []
 
+    # ---------------------------------------------
+    # 1. Evaluate existing database programs
+    # ---------------------------------------------
+
     for program in programs:
+
         recommendation = evaluate_program(
             db=db,
             student=student,
@@ -315,14 +417,87 @@ def generate_recommendations(
             student_results=student_results,
         )
 
-        if use_ai:
-            recommendation = enhance_recommendation(
-                recommendation=recommendation,
-                student_country=student.country,
-                academic_results=academic_results,
-            )
+        recommendation = run_multi_agent_workflow(
+            university=program.university,
+            program=program,
+            student_country=student.country,
+            academic_results=academic_results,
+            preferences=preferences,
+            recommendation=recommendation,
+            use_ai=False,
+        )
 
         recommendations.append(recommendation)
+
+    # ---------------------------------------------
+    # 2. Identify majors with insufficient matches
+    # ---------------------------------------------
+
+    minimum_matches_per_major = 3
+
+    majors_needing_discovery = []
+
+    for major in intended_majors:
+
+        matching_count = sum(
+            1
+            for recommendation in recommendations
+            if recommendation.program_name.strip().casefold()
+            == major.strip().casefold()
+        )
+
+        if matching_count < minimum_matches_per_major:
+            majors_needing_discovery.append(major)
+
+    # ---------------------------------------------
+    # 3. Discover additional universities
+    # ---------------------------------------------
+
+    discovery_warning = None
+
+    if use_ai and majors_needing_discovery:
+
+        try:
+
+            discovered = (
+                generate_discovered_recommendations(
+                    intended_majors=majors_needing_discovery,
+                    preferences=preferences,
+                    student_country=student.country,
+                    existing_recommendations=recommendations,
+                    student_results=student_results,
+                    max_universities=1,
+                )
+            )
+
+            recommendations.extend(discovered)
+
+            if not discovered:
+                discovery_warning = (
+                    "No additional university matches "
+                    "could be retrieved at this time."
+                )
+
+            logger.info(
+                "Added %s discovered recommendations.",
+                len(discovered),
+            )
+
+        except Exception:
+
+            logger.exception(
+                "Dynamic university discovery failed."
+            )
+
+            discovery_warning = (
+                "Live university discovery is temporarily "
+                "unavailable. Existing recommendations "
+                "are still displayed."
+            )
+
+    # ---------------------------------------------
+    # 4. Rank all recommendations
+    # ---------------------------------------------
 
     status_priority = {
         "SATISFIED": 0,
@@ -330,20 +505,65 @@ def generate_recommendations(
         "NOT_SATISFIED": 2,
     }
 
-    recommendations.sort(
-        key=lambda recommendation: (
+    financial_priority = {
+        "WITHIN_BUDGET": 0,
+        "UNKNOWN": 1,
+        "ABOVE_BUDGET": 2,
+    }
+
+    def ranking_key(recommendation):
+
+        fit = recommendation.university_fit
+        financial = recommendation.financial_aid
+
+        region_priority = (
+            0 if fit and fit.region_match is True
+            else 2 if fit and fit.region_match is False
+            else 1
+        )
+
+        affordability_priority = (
+            financial_priority[
+                financial.affordability_status
+            ]
+            if financial
+            else 1
+        )
+
+        return (
             status_priority[
                 recommendation.evaluated_requirements_status
             ],
-            not bool(recommendation.subject_assessments or recommendation.aggregate_assessments),
+            not bool(
+                recommendation.subject_assessments
+                or recommendation.aggregate_assessments
+            ),
+            affordability_priority,
+            region_priority,
             recommendation.university_name,
         )
-    )
 
+    recommendations.sort(key=ranking_key)
+    for recommendation in recommendations:
+
+        logger.warning(
+            "FINAL FINANCIAL PAYLOAD: %s | Origin: %s | "
+            "Financial aid present: %s",
+            recommendation.university_name,
+            recommendation.recommendation_origin,
+            recommendation.financial_aid is not None,
+        )
+    # ---------------------------------------------
+    # 5. Return combined recommendations
+    # ---------------------------------------------
     return RecommendationResponse(
         student_index=student.student_index,
         student_country=student.country,
         credential_type="WAEC",
+
+        preferences_snapshot=preferences_snapshot,
+
         total_recommendations=len(recommendations),
         recommendations=recommendations,
+        discovery_warning=discovery_warning,
     )

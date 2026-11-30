@@ -1,4 +1,4 @@
-from app.ai.client import client, MODEL
+from app.ai.generation import generate_text
 
 
 def get_baseline_assessment(
@@ -25,12 +25,4 @@ Does this student appear to meet the academic admission requirements?
 Briefly explain your reasoning.
 """
 
-    response = client.interactions.create(
-        model=MODEL,
-        input=prompt,
-    )
-
-    if response.output_text is None:
-        raise ValueError("Gemini returned no text response.")
-
-    return response.output_text
+    return generate_text(prompt)

@@ -13,12 +13,15 @@ DATA_PATH = (
 
 
 def seed_universities():
+
     db = SessionLocal()
 
     universities_added = 0
+    universities_updated = 0
     programs_added = 0
 
     try:
+
         with DATA_PATH.open(encoding="utf-8") as file:
             universities = json.load(file)
 
@@ -34,6 +37,7 @@ def seed_universities():
             )
 
             if university is None:
+
                 university = University(
                     name=entry["name"],
                     country=entry["country"],
@@ -43,6 +47,12 @@ def seed_universities():
                 db.flush()
 
                 universities_added += 1
+
+            else:
+                universities_updated += 1
+
+            university.state = entry.get("state")
+            university.region = entry.get("region")
 
             for program_name in entry["programs"]:
 
@@ -56,6 +66,7 @@ def seed_universities():
                 )
 
                 if program is None:
+
                     program = Program(
                         university_id=university.id,
                         name=program_name,
@@ -68,6 +79,7 @@ def seed_universities():
 
         print("University data seeded successfully.")
         print(f"Universities added: {universities_added}")
+        print(f"Universities updated: {universities_updated}")
         print(f"Programs added: {programs_added}")
 
     except Exception:
