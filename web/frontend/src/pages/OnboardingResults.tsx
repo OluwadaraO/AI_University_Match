@@ -10,10 +10,10 @@ import {
   getStudentCredentials,
   type CredentialResponse,
 } from "../services/api";
-
+import { useCompleteOnboarding } from "../hooks/useCompleteOnboarding";
 export default function OnboardingResults() {
   const navigate = useNavigate();
-
+  const { finishOnboarding, completing, completionError,} = useCompleteOnboarding();
   const [studentIndex, setStudentIndex] = useState("");
   const [credential, setCredential] =
     useState<CredentialResponse | null>(null);
@@ -103,20 +103,28 @@ export default function OnboardingResults() {
           credential={credential}
           onSaved={setCredential}
         />
-
+        {completionError && (
+        <div
+            role="alert"
+            className="mb-4 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700"
+        >
+            {completionError}
+        </div>
+        )}
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
           <button
             type="button"
-            onClick={() => navigate("/home")}
+            onClick={finishOnboarding}
             className="text-sm font-medium text-gray-500 hover:text-gray-900"
+            disabled={completing}
           >
             Skip for now
           </button>
 
           <button
             type="button"
-            onClick={() => navigate("/home")}
-            disabled={!credential}
+            onClick={finishOnboarding}
+            disabled={!credential || completing}
             className="rounded-xl bg-[#176B54] px-6 py-3 font-semibold text-white disabled:cursor-not-allowed disabled:opacity-40"
           >
             Continue

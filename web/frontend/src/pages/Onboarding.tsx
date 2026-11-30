@@ -6,10 +6,10 @@ import {
   Compass,
   Sparkles,
 } from "lucide-react";
-
+import { useCompleteOnboarding } from "../hooks/useCompleteOnboarding";
 export default function Onboarding() {
   const navigate = useNavigate();
-
+  const {finishOnboarding,completing,completionError,} = useCompleteOnboarding();
   return (
     <div className="flex min-h-screen items-center justify-center bg-[#FAFAF7] px-6 py-12">
       <div className="w-full max-w-xl text-center">
@@ -62,11 +62,19 @@ export default function Onboarding() {
           Get started
           <ArrowRight size={19} />
         </button>
-
+        {completionError && (
+        <div
+            role="alert"
+            className="mb-4 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700"
+        >
+            {completionError}
+        </div>
+        )}
         <button
           type="button"
-          onClick={() => navigate("/home")}
+          onClick={finishOnboarding}
           className="mt-4 w-full rounded-xl px-6 py-3 font-medium text-gray-500 transition hover:text-gray-900"
+          disabled={completing}
         >
           Skip for now
         </button>

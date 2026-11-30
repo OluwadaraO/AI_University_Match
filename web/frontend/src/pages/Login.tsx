@@ -32,7 +32,12 @@ export default function Login() {
       sessionStorage.setItem("access_token", response.access_token);
 
       // Temporary: onboarding completion tracking comes later.
-      navigate("/onboarding", { replace: true });
+      navigate(
+        response.onboarding_completed
+            ? "/home"
+            : "/onboarding",
+        { replace: true }
+        );
     } catch (err) {
       setError(
         err instanceof Error

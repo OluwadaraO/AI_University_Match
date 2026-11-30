@@ -2,6 +2,17 @@ import type {
   RecommendationResponse,
 } from "../types/recommendation";
 
+import type {
+  StudentPreferences,
+  StudentPreferenceResponse,
+} from "../types/preferences";
+
+import type {
+  SavedSearchCreate,
+  SavedSearchSummary,
+  SavedSearchResponse,
+} from "../types/savedSearch";
+
 const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL ?? "http://127.0.0.1:8000";
 
@@ -13,6 +24,7 @@ export type RegisterRequest = {
 export type UserResponse = {
   id: number;
   email: string;
+  onboarding_completed: boolean;
 };
 
 export async function registerUser(
@@ -47,6 +59,7 @@ export type LoginRequest = {
 export type LoginResponse = {
   access_token: string;
   token_type: string;
+  onboarding_completed: boolean;
 };
 
 export async function loginUser(
@@ -284,4 +297,141 @@ export async function getRecommendations(
   }
 
   return response.json();
+}
+
+export async function getStudentPreferences():
+  Promise<StudentPreferenceResponse | null> {
+
+  const response = await fetch(
+    `${API_BASE_URL}/preferences/me`,
+    {
+      headers: authHeaders(),
+    }
+  );
+
+  if (!response.ok) {
+    throw new Error("Failed to retrieve preferences.");
+  }
+
+  return response.json();
+}
+
+
+export async function saveStudentPreferences(
+  preferences: StudentPreferences
+): Promise<StudentPreferenceResponse> {
+
+  const response = await fetch(
+    `${API_BASE_URL}/preferences/me`,
+    {
+      method: "PUT",
+      headers: authHeaders(),
+      body: JSON.stringify(preferences),
+    }
+  );
+
+  if (!response.ok) {
+    const error = await response.json().catch(() => null);
+
+    throw new Error(
+      typeof error?.detail === "string"
+        ? error.detail
+        : "Failed to save preferences."
+    );
+  }
+
+  return response.json();
+}
+
+export async function completeOnboarding(): Promise<UserResponse> {
+  const response = await fetch(
+    `${API_BASE_URL}/auth/onboarding/complete`,
+    {
+      method: "PATCH",
+      headers: authHeaders(),
+    }
+  );
+
+  if (!response.ok) {
+    const error = await response.json().catch(() => null);
+
+    throw new Error(
+      typeof error?.detail === "string"
+        ? error.detail
+        : "Unable to complete onboarding. Please try again."
+    );
+  }
+
+  return response.json();
+}
+
+export async function saveSearch(
+  payload: SavedSearchCreate
+): Promise<SavedSearchResponse> {
+  const response = await fetch(
+    `${API_BASE_URL}/saved-searches`,
+    {
+      method: "POST",
+      headers: authHeaders(),
+      body: JSON.stringify(payload),
+    }
+  );
+
+  if (!response.ok) {
+    throw new Error("Failed to save search.");
+  }
+
+  return response.json();
+}
+
+export async function getSavedSearches():
+  Promise<SavedSearchSummary[]> {
+  const response = await fetch(
+    `${API_BASE_URL}/saved-searches`,
+    {
+      method: "GET",
+      headers: authHeaders(),
+    }
+  );
+
+  if (!response.ok) {
+    throw new Error("Failed to retrieve saved searches.");
+  }
+
+  return response.json();
+}
+
+
+export async function getSavedSearch(
+  searchId: number
+): Promise<SavedSearchResponse> {
+  const response = await fetch(
+    `${API_BASE_URL}/saved-searches/${searchId}`,
+    {
+      method: "GET",
+      headers: authHeaders(),
+    }
+  );
+
+  if (!response.ok) {
+    throw new Error("Failed to retrieve saved search.");
+  }
+
+  return response.json();
+}
+
+export async function deleteSavedSearch(
+  searchId: number
+): Promise<void> {
+  const response = await fetch(
+    `${API_BASE_URL}/saved-searches/${searchId}`,
+    {
+      method: "DELETE",
+      headers: authHeaders(),
+    }
+  );
+
+  if (!response.ok) {
+    throw new Error("Failed to delete saved search.");
+  }
 }

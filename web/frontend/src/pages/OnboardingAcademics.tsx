@@ -8,10 +8,10 @@ import {
   getStudentProfile,
   type StudentProfileResponse,
 } from "../services/api";
-
+import { useCompleteOnboarding } from "../hooks/useCompleteOnboarding";
 export default function OnboardingAcademics() {
   const navigate = useNavigate();
-
+  const { finishOnboarding, completing,completionError,} = useCompleteOnboarding();
   const [country, setCountry] = useState("Nigeria");
   const [educationLevel, setEducationLevel] = useState("");
   const [existingProfile, setExistingProfile] =
@@ -193,12 +193,20 @@ export default function OnboardingAcademics() {
               {error}
             </div>
           )}
-
+            {completionError && (
+            <div
+                role="alert"
+                className="mb-4 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700"
+            >
+                {completionError}
+            </div>
+            )}
           <div className="flex flex-col gap-3 border-t border-gray-100 pt-6 sm:flex-row sm:justify-between">
             <button
               type="button"
-              onClick={() => navigate("/home")}
+              onClick={finishOnboarding}
               className="rounded-xl px-5 py-3 text-sm font-medium text-gray-500 hover:text-gray-900"
+              disabled={completing}
             >
               Skip for now
             </button>
