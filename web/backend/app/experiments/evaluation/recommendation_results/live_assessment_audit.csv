@@ -1,0 +1,25 @@
+student_id,university,assessment,expected,actual,correct,source_url,source_preserved,notes
+S01,UIUC,Mathematics,UNKNOWN,UNKNOWN,True,https://www.admissions.illinois.edu/first-year-requirements/,True,Coursework years and trigonometry level not supplied.
+S01,WVU,minimum_gpa,UNKNOWN,UNKNOWN,True,https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/,True,No university-converted GPA supplied.
+S01,WKU,minimum_credits,SATISFIED,SATISFIED,True,https://www.wku.edu/international/documents/nigeria.pdf,True,8 qualifying grades; record_complete=True.
+S01,WKU,minimum_percentage,UNKNOWN,UNKNOWN,True,https://www.wku.edu/international/documents/nigeria.pdf,True,Verified secondary academic average unavailable.
+S02,UIUC,Mathematics,UNKNOWN,UNKNOWN,True,https://www.admissions.illinois.edu/first-year-requirements/,True,Coursework years and trigonometry level not supplied.
+S02,WVU,minimum_gpa,UNKNOWN,UNKNOWN,True,https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/,True,No university-converted GPA supplied.
+S02,WKU,minimum_credits,SATISFIED,SATISFIED,True,https://www.wku.edu/international/documents/nigeria.pdf,True,5 qualifying grades; record_complete=True.
+S02,WKU,minimum_percentage,UNKNOWN,UNKNOWN,True,https://www.wku.edu/international/documents/nigeria.pdf,True,Verified secondary academic average unavailable.
+S03,UIUC,Mathematics,UNKNOWN,UNKNOWN,True,https://www.admissions.illinois.edu/first-year-requirements/,True,Coursework years and trigonometry level not supplied.
+S03,WVU,minimum_gpa,UNKNOWN,UNKNOWN,True,https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/,True,No university-converted GPA supplied.
+S03,WKU,minimum_credits,NOT_SATISFIED,UNKNOWN,False,https://www.wku.edu/international/documents/nigeria.pdf,True,2 qualifying grades; record_complete=True.
+S03,WKU,minimum_percentage,UNKNOWN,UNKNOWN,True,https://www.wku.edu/international/documents/nigeria.pdf,True,Verified secondary academic average unavailable.
+S04,UIUC,Mathematics,UNKNOWN,UNKNOWN,True,https://www.admissions.illinois.edu/first-year-requirements/,True,Coursework years and trigonometry level not supplied.
+S04,WVU,minimum_gpa,UNKNOWN,UNKNOWN,True,https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/,True,No university-converted GPA supplied.
+S04,WKU,minimum_credits,SATISFIED,SATISFIED,True,https://www.wku.edu/international/documents/nigeria.pdf,True,6 qualifying grades; record_complete=False.
+S04,WKU,minimum_percentage,UNKNOWN,UNKNOWN,True,https://www.wku.edu/international/documents/nigeria.pdf,True,Verified secondary academic average unavailable.
+S05,UIUC,Mathematics,UNKNOWN,UNKNOWN,True,https://www.admissions.illinois.edu/first-year-requirements/,True,Coursework years and trigonometry level not supplied.
+S05,WVU,minimum_gpa,UNKNOWN,UNKNOWN,True,https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/,True,No university-converted GPA supplied.
+S05,WKU,minimum_credits,SATISFIED,SATISFIED,True,https://www.wku.edu/international/documents/nigeria.pdf,True,7 qualifying grades; record_complete=True.
+S05,WKU,minimum_percentage,UNKNOWN,UNKNOWN,True,https://www.wku.edu/international/documents/nigeria.pdf,True,Verified secondary academic average unavailable.
+S06,UIUC,Mathematics,UNKNOWN,UNKNOWN,True,https://www.admissions.illinois.edu/first-year-requirements/,True,Coursework years and trigonometry level not supplied.
+S06,WVU,minimum_gpa,UNKNOWN,UNKNOWN,True,https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/,True,No university-converted GPA supplied.
+S06,WKU,minimum_credits,UNKNOWN,UNKNOWN,True,https://www.wku.edu/international/documents/nigeria.pdf,True,1 qualifying grades; record_complete=False.
+S06,WKU,minimum_percentage,UNKNOWN,UNKNOWN,True,https://www.wku.edu/international/documents/nigeria.pdf,True,Verified secondary academic average unavailable.

@@ -1,0 +1,19 @@
+student_id,university,program,record_complete,qualifying_credits,gold_status,actual_evaluated_status,actual_academic_status,correct,source_preserved,financial_payload_present,major_match,agent_trace_correct,requirements_complete,ai_generated,notes
+S01,UIUC,Computer Science,True,8,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S01,WVU,Computer Science,True,8,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S01,WKU,Computer Science,True,8,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S02,UIUC,Computer Science,True,5,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S02,WVU,Computer Science,True,5,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S02,WKU,Computer Science,True,5,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S03,UIUC,Computer Science,True,2,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S03,WVU,Computer Science,True,2,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S03,WKU,Computer Science,True,2,NOT_SATISFIED,UNKNOWN,UNKNOWN,False,True,True,True,True,False,False,Complete S03 has fewer than five credits; completeness not conveyed to matcher.
+S04,UIUC,Computer Science,False,6,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S04,WVU,Computer Science,False,6,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S04,WKU,Computer Science,False,6,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S05,UIUC,Computer Science,True,7,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S05,WVU,Computer Science,True,7,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S05,WKU,Computer Science,True,7,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S06,UIUC,Computer Science,False,1,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S06,WVU,Computer Science,False,1,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
+S06,WKU,Computer Science,False,1,UNKNOWN,UNKNOWN,UNKNOWN,True,True,True,True,True,False,False,Missing required evidence; UNKNOWN appropriate.
