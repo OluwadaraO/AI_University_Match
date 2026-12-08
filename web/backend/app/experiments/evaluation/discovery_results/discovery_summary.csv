@@ -1,0 +1,11 @@
+﻿major,target,source_count,raw_unique_candidates,internally_validated_candidates,returned_count,parse_failure,seconds_including_throttle,error
+Computer Engineering,3,10,9,7,3,False,5.305,
+Chemistry,3,10,10,9,3,False,33.783,
+Biology,3,10,4,3,3,False,4.588,
+Computer Science,3,10,3,3,3,False,2.407,
+Psychology,3,10,6,3,3,False,32.643,
+Mechanical Engineering,3,10,9,5,3,False,33.327,
+Accounting,3,10,4,4,3,False,33.49,
+Nursing,3,10,4,3,3,False,34.219,
+Economics,3,10,8,7,3,False,36.545,
+Political Science,3,8,8,7,3,False,32.319,

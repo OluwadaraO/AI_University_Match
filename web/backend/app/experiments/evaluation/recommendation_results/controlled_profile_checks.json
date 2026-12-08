@@ -1,0 +1,50 @@
+[
+  {
+    "student_id": "S01",
+    "all_expected_programs_returned": true,
+    "no_duplicate_programs": true,
+    "count_consistent": true,
+    "status_ranking_correct": true,
+    "major_correct": true
+  },
+  {
+    "student_id": "S02",
+    "all_expected_programs_returned": true,
+    "no_duplicate_programs": true,
+    "count_consistent": true,
+    "status_ranking_correct": true,
+    "major_correct": true
+  },
+  {
+    "student_id": "S03",
+    "all_expected_programs_returned": true,
+    "no_duplicate_programs": true,
+    "count_consistent": true,
+    "status_ranking_correct": true,
+    "major_correct": true
+  },
+  {
+    "student_id": "S04",
+    "all_expected_programs_returned": true,
+    "no_duplicate_programs": true,
+    "count_consistent": true,
+    "status_ranking_correct": true,
+    "major_correct": true
+  },
+  {
+    "student_id": "S05",
+    "all_expected_programs_returned": true,
+    "no_duplicate_programs": true,
+    "count_consistent": true,
+    "status_ranking_correct": true,
+    "major_correct": true
+  },
+  {
+    "student_id": "S06",
+    "all_expected_programs_returned": true,
+    "no_duplicate_programs": true,
+    "count_consistent": true,
+    "status_ranking_correct": true,
+    "major_correct": true
+  }
+]

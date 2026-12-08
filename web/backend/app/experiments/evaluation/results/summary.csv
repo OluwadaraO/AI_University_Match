@@ -1,0 +1,5 @@
+method,planned,attempted,valid,correct,accuracy,errors,invalid_format,false_satisfied,false_not_satisfied,unknown_correct,unknown_planned,mean_seconds,api_attempts
+baseline,30,30,28,23,0.7667,0,2,0,5,14,16,1.507,34
+grounded,30,30,29,26,0.8667,0,1,1,2,15,16,1.608,32
+gvr,30,30,30,29,0.9667,0,0,0,0,16,16,1.676,36
+deterministic,30,30,30,29,0.9667,0,0,0,0,16,16,0.0,0

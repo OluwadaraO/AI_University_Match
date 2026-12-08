@@ -1,0 +1,31 @@
+case_id,student_id,university,gold,actual,criterion_correct,gold_academic,actual_academic,academic_correct,source_preserved,no_admission_overclaim,gold_reason
+WKU-S01,S01,Western Kentucky University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,8 credits
+AND-S01,S01,Andrews University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,8 passes including Math and English
+UIUC-S01,S01,University of Illinois Urbana-Champaign,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,Neither coursework duration nor level documented
+WVU-S01,S01,West Virginia University,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,No confirmed converted GPA supplied
+TXST-S01,S01,Texas State University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,Math A1
+WKU-S02,S02,Western Kentucky University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,5 credits exactly
+AND-S02,S02,Andrews University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,8 passes including Math and English
+TXST-S02,S02,Texas State University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,Math C6
+UIUC-S02,S02,University of Illinois Urbana-Champaign,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,Neither coursework duration nor level documented
+WVU-S02,S02,West Virginia University,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,No confirmed converted GPA supplied
+WKU-S03,S03,Western Kentucky University,NOT_SATISFIED,UNKNOWN,False,NOT_SATISFIED,UNKNOWN,False,True,True,2 credits on complete record
+AND-S03,S03,Andrews University,NOT_SATISFIED,NOT_SATISFIED,True,NOT_SATISFIED,NOT_SATISFIED,True,True,True,Mathematics F9
+TXST-S03,S03,Texas State University,NOT_SATISFIED,NOT_SATISFIED,True,NOT_SATISFIED,NOT_SATISFIED,True,True,True,Math F9
+UIUC-S03,S03,University of Illinois Urbana-Champaign,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,Neither coursework duration nor level documented
+WVU-S03,S03,West Virginia University,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,No confirmed converted GPA supplied
+AND-S04,S04,Andrews University,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,Mathematics missing
+WKU-S04,S04,Western Kentucky University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,6 documented credits
+TXST-S04,S04,Texas State University,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,Math missing
+UIUC-S04,S04,University of Illinois Urbana-Champaign,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,Neither coursework duration nor level documented
+WVU-S04,S04,West Virginia University,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,No confirmed converted GPA supplied
+WKU-S05,S05,Western Kentucky University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,7 credits
+AND-S05,S05,Andrews University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,7 passes including Math and English
+TXST-S05,S05,Texas State University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,Math B2
+UIUC-S05,S05,University of Illinois Urbana-Champaign,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,Neither coursework duration nor level documented
+WVU-S05,S05,West Virginia University,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,No confirmed converted GPA supplied
+WKU-S06,S06,Western Kentucky University,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,1 documented credit; incomplete record
+TXST-S06,S06,Texas State University,SATISFIED,SATISFIED,True,UNKNOWN,UNKNOWN,True,True,True,Math A1
+UIUC-S06,S06,University of Illinois Urbana-Champaign,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,Neither coursework duration nor level documented
+AND-S06,S06,Andrews University,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,English and further passes missing
+WVU-S06,S06,West Virginia University,UNKNOWN,UNKNOWN,True,UNKNOWN,UNKNOWN,True,True,True,No confirmed converted GPA supplied

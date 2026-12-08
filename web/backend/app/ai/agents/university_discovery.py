@@ -210,8 +210,7 @@ def generate_candidates(
     ]
     candidate_limit = min(
         len(compact_sources),
-        max(8, max_universities * 4),
-        10,
+        3,
     )
 
     recovery_instructions = ""

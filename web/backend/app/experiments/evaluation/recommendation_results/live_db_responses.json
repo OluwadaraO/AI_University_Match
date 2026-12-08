@@ -1,0 +1,2273 @@
+[
+  {
+    "student_id": "S01",
+    "student": {
+      "student_id": "S01",
+      "description": "Strong academic qualifications",
+      "country": "Nigeria",
+      "credential_type": "WAEC",
+      "record_complete": true,
+      "academic_results": {
+        "Mathematics": "A1",
+        "English Language": "A1",
+        "Physics": "B2",
+        "Chemistry": "B2",
+        "Biology": "A1",
+        "Economics": "B2",
+        "Geography": "B3",
+        "Civic Education": "A1"
+      }
+    },
+    "response": {
+      "student_index": "EVAL-S01",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 3,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 1,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 3,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "A1",
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+              "sources": [
+                {
+                  "id": 6,
+                  "title": "UIUC First-Year Requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "Applicants to Grainger College of Engineering majors must complete at least 3.5 years of mathematics, including trigonometry or a higher course level.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": "Illinois",
+          "university_region": "Midwest",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 3,
+                "name": "Grainger Engineering First-Year Merit Scholarships",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Limited awards are available to first-year international engineering students. Evaluation considers academic performance, coursework rigor and other application factors.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "Grainger College of Engineering Scholarship FAQs",
+                  "url": "https://grainger.illinois.edu/academics/undergraduate/aid/scholarship-faqs",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Some first-year engineering scholarships are available to international students. Incoming freshmen are considered through their admission applications. Individual award values and availability vary.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 2,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 4,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 8,
+                  "title": "WVU Admission Requirements for Nigeria",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "WVU evaluates Nigerian freshman applicants using a converted GPA threshold of 2.5 on a four-point scale. WASSCE results are reviewed, and certain majors may require a higher GPA.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "West Virginia",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 2,
+                "name": "Global Affairs International Merit Scholarship",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Unconditional admission, first-time undergraduate freshman status, full-time enrollment, F-1 or J-1 status, and qualification for a freshman scholarship.",
+                "application_required": true,
+                "renewable": true,
+                "application_deadline": "2026-04-17",
+                "matches_preference": null,
+                "explanation": "The published application deadline has passed. Availability for a future admission cycle has not been confirmed.",
+                "source": {
+                  "title": "WVU Global Affairs Merit Awards",
+                  "url": "https://isss.wvu.edu/students-services/scholarships/global",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Published 2026 award levels are $4,000, $6,000 and $8,000 annually. Renewal requires a 2.75 GPA and 30 credits each academic year. The published priority deadline has passed; future availability is unconfirmed.",
+                  "academic_year": "2026-2027",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum credits: The student has 8 recorded subjects graded C6 or better, meeting the minimum of 5. Minimum percentage: The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 8.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 8 recorded subjects graded C6 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_percentage",
+              "requirement_level": "required",
+              "required_value": 75.0,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "Kentucky",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": 27648,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 1,
+                "name": "Tuition Incentive Program International (TIPI)",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Available to eligible undergraduate F-1 students from Africa and other listed regions. Awards depend on secondary-school GPA converted to the US scale. Fully online programs are excluded.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "WKU TIPI Scholarship",
+                  "url": "https://www.wku.edu/international/tipi/",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Academic tuition incentives are offered to eligible international undergraduates for up to eight semesters. Award amounts depend on academic performance. No separate scholarship application is required.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": {
+              "title": "WKU Tuition and Fees 2026-2027",
+              "url": "https://www.wku.edu/billing/tuition_fees_2627.php",
+              "verified_date": "2026-11-28",
+              "retrieved_date": null,
+              "evidence_text": "Full-time international undergraduate base tuition is $13,824 per semester. Annual base tuition is calculated using two semesters. Additional fees may apply.",
+              "academic_year": "2026-2027",
+              "source_origin": "database"
+            },
+            "explanation": "Published annual tuition is $27,648 for 2026-2027. You have not specified a tuition budget. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  },
+  {
+    "student_id": "S02",
+    "student": {
+      "student_id": "S02",
+      "description": "Exactly five credits at the minimum grade boundary",
+      "country": "Nigeria",
+      "credential_type": "WAEC",
+      "record_complete": true,
+      "academic_results": {
+        "Mathematics": "C6",
+        "English Language": "C6",
+        "Physics": "C6",
+        "Chemistry": "C6",
+        "Biology": "C6",
+        "Economics": "D7",
+        "Geography": "E8",
+        "Civic Education": "D7"
+      }
+    },
+    "response": {
+      "student_index": "EVAL-S02",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 3,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 1,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 3,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "C6",
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+              "sources": [
+                {
+                  "id": 6,
+                  "title": "UIUC First-Year Requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "Applicants to Grainger College of Engineering majors must complete at least 3.5 years of mathematics, including trigonometry or a higher course level.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": "Illinois",
+          "university_region": "Midwest",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 3,
+                "name": "Grainger Engineering First-Year Merit Scholarships",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Limited awards are available to first-year international engineering students. Evaluation considers academic performance, coursework rigor and other application factors.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "Grainger College of Engineering Scholarship FAQs",
+                  "url": "https://grainger.illinois.edu/academics/undergraduate/aid/scholarship-faqs",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Some first-year engineering scholarships are available to international students. Incoming freshmen are considered through their admission applications. Individual award values and availability vary.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 2,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 4,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 8,
+                  "title": "WVU Admission Requirements for Nigeria",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "WVU evaluates Nigerian freshman applicants using a converted GPA threshold of 2.5 on a four-point scale. WASSCE results are reviewed, and certain majors may require a higher GPA.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "West Virginia",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 2,
+                "name": "Global Affairs International Merit Scholarship",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Unconditional admission, first-time undergraduate freshman status, full-time enrollment, F-1 or J-1 status, and qualification for a freshman scholarship.",
+                "application_required": true,
+                "renewable": true,
+                "application_deadline": "2026-04-17",
+                "matches_preference": null,
+                "explanation": "The published application deadline has passed. Availability for a future admission cycle has not been confirmed.",
+                "source": {
+                  "title": "WVU Global Affairs Merit Awards",
+                  "url": "https://isss.wvu.edu/students-services/scholarships/global",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Published 2026 award levels are $4,000, $6,000 and $8,000 annually. Renewal requires a 2.75 GPA and 30 credits each academic year. The published priority deadline has passed; future availability is unconfirmed.",
+                  "academic_year": "2026-2027",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum credits: The student has 5 recorded subjects graded C6 or better, meeting the minimum of 5. Minimum percentage: The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 5.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 5 recorded subjects graded C6 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_percentage",
+              "requirement_level": "required",
+              "required_value": 75.0,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "Kentucky",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": 27648,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 1,
+                "name": "Tuition Incentive Program International (TIPI)",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Available to eligible undergraduate F-1 students from Africa and other listed regions. Awards depend on secondary-school GPA converted to the US scale. Fully online programs are excluded.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "WKU TIPI Scholarship",
+                  "url": "https://www.wku.edu/international/tipi/",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Academic tuition incentives are offered to eligible international undergraduates for up to eight semesters. Award amounts depend on academic performance. No separate scholarship application is required.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": {
+              "title": "WKU Tuition and Fees 2026-2027",
+              "url": "https://www.wku.edu/billing/tuition_fees_2627.php",
+              "verified_date": "2026-11-28",
+              "retrieved_date": null,
+              "evidence_text": "Full-time international undergraduate base tuition is $13,824 per semester. Annual base tuition is calculated using two semesters. Additional fees may apply.",
+              "academic_year": "2026-2027",
+              "source_origin": "database"
+            },
+            "explanation": "Published annual tuition is $27,648 for 2026-2027. You have not specified a tuition budget. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  },
+  {
+    "student_id": "S03",
+    "student": {
+      "student_id": "S03",
+      "description": "Insufficient academic qualifications",
+      "country": "Nigeria",
+      "credential_type": "WAEC",
+      "record_complete": true,
+      "academic_results": {
+        "Mathematics": "F9",
+        "English Language": "D7",
+        "Physics": "E8",
+        "Chemistry": "D7",
+        "Biology": "F9",
+        "Economics": "E8",
+        "Geography": "C6",
+        "Civic Education": "C5"
+      }
+    },
+    "response": {
+      "student_index": "EVAL-S03",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 3,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 1,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 3,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "F9",
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+              "sources": [
+                {
+                  "id": 6,
+                  "title": "UIUC First-Year Requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "Applicants to Grainger College of Engineering majors must complete at least 3.5 years of mathematics, including trigonometry or a higher course level.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": "Illinois",
+          "university_region": "Midwest",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 3,
+                "name": "Grainger Engineering First-Year Merit Scholarships",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Limited awards are available to first-year international engineering students. Evaluation considers academic performance, coursework rigor and other application factors.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "Grainger College of Engineering Scholarship FAQs",
+                  "url": "https://grainger.illinois.edu/academics/undergraduate/aid/scholarship-faqs",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Some first-year engineering scholarships are available to international students. Incoming freshmen are considered through their admission applications. Individual award values and availability vary.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 2,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 4,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 8,
+                  "title": "WVU Admission Requirements for Nigeria",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "WVU evaluates Nigerian freshman applicants using a converted GPA threshold of 2.5 on a four-point scale. WASSCE results are reviewed, and certain majors may require a higher GPA.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "West Virginia",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 2,
+                "name": "Global Affairs International Merit Scholarship",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Unconditional admission, first-time undergraduate freshman status, full-time enrollment, F-1 or J-1 status, and qualification for a freshman scholarship.",
+                "application_required": true,
+                "renewable": true,
+                "application_deadline": "2026-04-17",
+                "matches_preference": null,
+                "explanation": "The published application deadline has passed. Availability for a future admission cycle has not been confirmed.",
+                "source": {
+                  "title": "WVU Global Affairs Merit Awards",
+                  "url": "https://isss.wvu.edu/students-services/scholarships/global",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Published 2026 award levels are $4,000, $6,000 and $8,000 annually. Renewal requires a 2.75 GPA and 30 credits each academic year. The published priority deadline has passed; future availability is unconfirmed.",
+                  "academic_year": "2026-2027",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum credits: Only 2 qualifying subjects are recorded, compared with the required 5. The completeness of the student's results has not been established. Minimum percentage: The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 2.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "Only 2 qualifying subjects are recorded, compared with the required 5. The completeness of the student's results has not been established.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_percentage",
+              "requirement_level": "required",
+              "required_value": 75.0,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "Kentucky",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": 27648,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 1,
+                "name": "Tuition Incentive Program International (TIPI)",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Available to eligible undergraduate F-1 students from Africa and other listed regions. Awards depend on secondary-school GPA converted to the US scale. Fully online programs are excluded.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "WKU TIPI Scholarship",
+                  "url": "https://www.wku.edu/international/tipi/",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Academic tuition incentives are offered to eligible international undergraduates for up to eight semesters. Award amounts depend on academic performance. No separate scholarship application is required.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": {
+              "title": "WKU Tuition and Fees 2026-2027",
+              "url": "https://www.wku.edu/billing/tuition_fees_2627.php",
+              "verified_date": "2026-11-28",
+              "retrieved_date": null,
+              "evidence_text": "Full-time international undergraduate base tuition is $13,824 per semester. Annual base tuition is calculated using two semesters. Additional fees may apply.",
+              "academic_year": "2026-2027",
+              "source_origin": "database"
+            },
+            "explanation": "Published annual tuition is $27,648 for 2026-2027. You have not specified a tuition budget. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  },
+  {
+    "student_id": "S04",
+    "student": {
+      "student_id": "S04",
+      "description": "Incomplete record with missing Mathematics",
+      "country": "Nigeria",
+      "credential_type": "WAEC",
+      "record_complete": false,
+      "academic_results": {
+        "English Language": "B2",
+        "Physics": "B3",
+        "Chemistry": "B2",
+        "Biology": "A1",
+        "Economics": "B3",
+        "Geography": "B2"
+      }
+    },
+    "response": {
+      "student_index": "EVAL-S04",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 3,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 1,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: No academic result was provided for Mathematics.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 3,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": null,
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "No academic result was provided for Mathematics.",
+              "sources": [
+                {
+                  "id": 6,
+                  "title": "UIUC First-Year Requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "Applicants to Grainger College of Engineering majors must complete at least 3.5 years of mathematics, including trigonometry or a higher course level.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": "Illinois",
+          "university_region": "Midwest",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 3,
+                "name": "Grainger Engineering First-Year Merit Scholarships",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Limited awards are available to first-year international engineering students. Evaluation considers academic performance, coursework rigor and other application factors.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "Grainger College of Engineering Scholarship FAQs",
+                  "url": "https://grainger.illinois.edu/academics/undergraduate/aid/scholarship-faqs",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Some first-year engineering scholarships are available to international students. Incoming freshmen are considered through their admission applications. Individual award values and availability vary.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 2,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 4,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 8,
+                  "title": "WVU Admission Requirements for Nigeria",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "WVU evaluates Nigerian freshman applicants using a converted GPA threshold of 2.5 on a four-point scale. WASSCE results are reviewed, and certain majors may require a higher GPA.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "West Virginia",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 2,
+                "name": "Global Affairs International Merit Scholarship",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Unconditional admission, first-time undergraduate freshman status, full-time enrollment, F-1 or J-1 status, and qualification for a freshman scholarship.",
+                "application_required": true,
+                "renewable": true,
+                "application_deadline": "2026-04-17",
+                "matches_preference": null,
+                "explanation": "The published application deadline has passed. Availability for a future admission cycle has not been confirmed.",
+                "source": {
+                  "title": "WVU Global Affairs Merit Awards",
+                  "url": "https://isss.wvu.edu/students-services/scholarships/global",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Published 2026 award levels are $4,000, $6,000 and $8,000 annually. Renewal requires a 2.75 GPA and 30 credits each academic year. The published priority deadline has passed; future availability is unconfirmed.",
+                  "academic_year": "2026-2027",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum credits: The student has 6 recorded subjects graded C6 or better, meeting the minimum of 5. Minimum percentage: The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 6.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 6 recorded subjects graded C6 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_percentage",
+              "requirement_level": "required",
+              "required_value": 75.0,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "Kentucky",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": 27648,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 1,
+                "name": "Tuition Incentive Program International (TIPI)",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Available to eligible undergraduate F-1 students from Africa and other listed regions. Awards depend on secondary-school GPA converted to the US scale. Fully online programs are excluded.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "WKU TIPI Scholarship",
+                  "url": "https://www.wku.edu/international/tipi/",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Academic tuition incentives are offered to eligible international undergraduates for up to eight semesters. Award amounts depend on academic performance. No separate scholarship application is required.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": {
+              "title": "WKU Tuition and Fees 2026-2027",
+              "url": "https://www.wku.edu/billing/tuition_fees_2627.php",
+              "verified_date": "2026-11-28",
+              "retrieved_date": null,
+              "evidence_text": "Full-time international undergraduate base tuition is $13,824 per semester. Annual base tuition is calculated using two semesters. Additional fees may apply.",
+              "academic_year": "2026-2027",
+              "source_origin": "database"
+            },
+            "explanation": "Published annual tuition is $27,648 for 2026-2027. You have not specified a tuition budget. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  },
+  {
+    "student_id": "S05",
+    "student": {
+      "student_id": "S05",
+      "description": "Strong overall qualifications with failed Physics",
+      "country": "Nigeria",
+      "credential_type": "WAEC",
+      "record_complete": true,
+      "academic_results": {
+        "Mathematics": "B2",
+        "English Language": "C4",
+        "Physics": "F9",
+        "Chemistry": "B3",
+        "Biology": "C5",
+        "Economics": "B2",
+        "Geography": "B3",
+        "Civic Education": "A1"
+      }
+    },
+    "response": {
+      "student_index": "EVAL-S05",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 3,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 1,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 3,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "B2",
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+              "sources": [
+                {
+                  "id": 6,
+                  "title": "UIUC First-Year Requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "Applicants to Grainger College of Engineering majors must complete at least 3.5 years of mathematics, including trigonometry or a higher course level.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": "Illinois",
+          "university_region": "Midwest",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 3,
+                "name": "Grainger Engineering First-Year Merit Scholarships",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Limited awards are available to first-year international engineering students. Evaluation considers academic performance, coursework rigor and other application factors.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "Grainger College of Engineering Scholarship FAQs",
+                  "url": "https://grainger.illinois.edu/academics/undergraduate/aid/scholarship-faqs",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Some first-year engineering scholarships are available to international students. Incoming freshmen are considered through their admission applications. Individual award values and availability vary.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 2,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 4,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 8,
+                  "title": "WVU Admission Requirements for Nigeria",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "WVU evaluates Nigerian freshman applicants using a converted GPA threshold of 2.5 on a four-point scale. WASSCE results are reviewed, and certain majors may require a higher GPA.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "West Virginia",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 2,
+                "name": "Global Affairs International Merit Scholarship",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Unconditional admission, first-time undergraduate freshman status, full-time enrollment, F-1 or J-1 status, and qualification for a freshman scholarship.",
+                "application_required": true,
+                "renewable": true,
+                "application_deadline": "2026-04-17",
+                "matches_preference": null,
+                "explanation": "The published application deadline has passed. Availability for a future admission cycle has not been confirmed.",
+                "source": {
+                  "title": "WVU Global Affairs Merit Awards",
+                  "url": "https://isss.wvu.edu/students-services/scholarships/global",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Published 2026 award levels are $4,000, $6,000 and $8,000 annually. Renewal requires a 2.75 GPA and 30 credits each academic year. The published priority deadline has passed; future availability is unconfirmed.",
+                  "academic_year": "2026-2027",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum credits: The student has 7 recorded subjects graded C6 or better, meeting the minimum of 5. Minimum percentage: The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 7.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 7 recorded subjects graded C6 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_percentage",
+              "requirement_level": "required",
+              "required_value": 75.0,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "Kentucky",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": 27648,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 1,
+                "name": "Tuition Incentive Program International (TIPI)",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Available to eligible undergraduate F-1 students from Africa and other listed regions. Awards depend on secondary-school GPA converted to the US scale. Fully online programs are excluded.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "WKU TIPI Scholarship",
+                  "url": "https://www.wku.edu/international/tipi/",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Academic tuition incentives are offered to eligible international undergraduates for up to eight semesters. Award amounts depend on academic performance. No separate scholarship application is required.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": {
+              "title": "WKU Tuition and Fees 2026-2027",
+              "url": "https://www.wku.edu/billing/tuition_fees_2627.php",
+              "verified_date": "2026-11-28",
+              "retrieved_date": null,
+              "evidence_text": "Full-time international undergraduate base tuition is $13,824 per semester. Annual base tuition is calculated using two semesters. Additional fees may apply.",
+              "academic_year": "2026-2027",
+              "source_origin": "database"
+            },
+            "explanation": "Published annual tuition is $27,648 for 2026-2027. You have not specified a tuition budget. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  },
+  {
+    "student_id": "S06",
+    "student": {
+      "student_id": "S06",
+      "description": "Highly incomplete academic record",
+      "country": "Nigeria",
+      "credential_type": "WAEC",
+      "record_complete": false,
+      "academic_results": {
+        "Mathematics": "A1"
+      }
+    },
+    "response": {
+      "student_index": "EVAL-S06",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 3,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 1,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 3,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "A1",
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+              "sources": [
+                {
+                  "id": 6,
+                  "title": "UIUC First-Year Requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "Applicants to Grainger College of Engineering majors must complete at least 3.5 years of mathematics, including trigonometry or a higher course level.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": "Illinois",
+          "university_region": "Midwest",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 3,
+                "name": "Grainger Engineering First-Year Merit Scholarships",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Limited awards are available to first-year international engineering students. Evaluation considers academic performance, coursework rigor and other application factors.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "Grainger College of Engineering Scholarship FAQs",
+                  "url": "https://grainger.illinois.edu/academics/undergraduate/aid/scholarship-faqs",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Some first-year engineering scholarships are available to international students. Incoming freshmen are considered through their admission applications. Individual award values and availability vary.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 2,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 4,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 8,
+                  "title": "WVU Admission Requirements for Nigeria",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "WVU evaluates Nigerian freshman applicants using a converted GPA threshold of 2.5 on a four-point scale. WASSCE results are reviewed, and certain majors may require a higher GPA.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "West Virginia",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 2,
+                "name": "Global Affairs International Merit Scholarship",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Unconditional admission, first-time undergraduate freshman status, full-time enrollment, F-1 or J-1 status, and qualification for a freshman scholarship.",
+                "application_required": true,
+                "renewable": true,
+                "application_deadline": "2026-04-17",
+                "matches_preference": null,
+                "explanation": "The published application deadline has passed. Availability for a future admission cycle has not been confirmed.",
+                "source": {
+                  "title": "WVU Global Affairs Merit Awards",
+                  "url": "https://isss.wvu.edu/students-services/scholarships/global",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Published 2026 award levels are $4,000, $6,000 and $8,000 annually. Renewal requires a 2.75 GPA and 30 credits each academic year. The published priority deadline has passed; future availability is unconfirmed.",
+                  "academic_year": "2026-2027",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum credits: Only 1 qualifying subjects are recorded, compared with the required 5. The completeness of the student's results has not been established. Minimum percentage: The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 1.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "Only 1 qualifying subjects are recorded, compared with the required 5. The completeness of the student's results has not been established.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 3,
+              "requirement_type": "minimum_percentage",
+              "requirement_level": "required",
+              "required_value": 75.0,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "The student's secondary-school percentage average is not available. WAEC letter grades do not establish an overall percentage.",
+              "sources": [
+                {
+                  "id": 7,
+                  "title": "WKU Admission Requirements for Students Educated in Nigeria",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-11-25",
+                  "evidence_text": "First-time freshmen need at least five WASSCE credit passes in the A1-C6 range and a secondary-level academic subject average of at least 75 percent. Higher requirements may apply.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": "Kentucky",
+          "university_region": "South",
+          "financial_aid": {
+            "annual_tuition": 27648,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [
+              {
+                "scholarship_id": 1,
+                "name": "Tuition Incentive Program International (TIPI)",
+                "scholarship_type": "merit",
+                "coverage_type": "variable",
+                "annual_amount": null,
+                "international_eligible": true,
+                "eligibility_status": "UNKNOWN",
+                "eligibility_requirements": "Available to eligible undergraduate F-1 students from Africa and other listed regions. Awards depend on secondary-school GPA converted to the US scale. Fully online programs are excluded.",
+                "application_required": false,
+                "renewable": null,
+                "application_deadline": null,
+                "matches_preference": null,
+                "explanation": "International students may be considered. Individual eligibility and award receipt have not been established.",
+                "source": {
+                  "title": "WKU TIPI Scholarship",
+                  "url": "https://www.wku.edu/international/tipi/",
+                  "verified_date": "2026-11-28",
+                  "retrieved_date": null,
+                  "evidence_text": "Academic tuition incentives are offered to eligible international undergraduates for up to eight semesters. Award amounts depend on academic performance. No separate scholarship application is required.",
+                  "academic_year": "UNSPECIFIED",
+                  "source_origin": "database"
+                }
+              }
+            ],
+            "source_origin": "database",
+            "tuition_source": {
+              "title": "WKU Tuition and Fees 2026-2027",
+              "url": "https://www.wku.edu/billing/tuition_fees_2627.php",
+              "verified_date": "2026-11-28",
+              "retrieved_date": null,
+              "evidence_text": "Full-time international undergraduate base tuition is $13,824 per semester. Annual base tuition is calculated using two semesters. Additional fees may apply.",
+              "academic_year": "2026-2027",
+              "source_origin": "database"
+            },
+            "explanation": "Published annual tuition is $27,648 for 2026-2027. You have not specified a tuition budget. 1 recorded scholarship opportunity or award category found. Confirm current availability and eligibility with the university.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  }
+]

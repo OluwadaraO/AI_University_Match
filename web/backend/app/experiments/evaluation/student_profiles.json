@@ -1,0 +1,95 @@
+[
+    {
+        "student_id": "S01",
+        "description": "Strong academic qualifications",
+        "country": "Nigeria",
+        "credential_type": "WAEC",
+        "record_complete": true,
+        "academic_results": {
+            "Mathematics": "A1",
+            "English Language": "A1",
+            "Physics": "B2",
+            "Chemistry": "B2",
+            "Biology": "A1",
+            "Economics": "B2",
+            "Geography": "B3",
+            "Civic Education": "A1"
+        }
+    },
+    {
+        "student_id": "S02",
+        "description": "Exactly five credits at the minimum grade boundary",
+        "country": "Nigeria",
+        "credential_type": "WAEC",
+        "record_complete": true,
+        "academic_results": {
+            "Mathematics": "C6",
+            "English Language": "C6",
+            "Physics": "C6",
+            "Chemistry": "C6",
+            "Biology": "C6",
+            "Economics": "D7",
+            "Geography": "E8",
+            "Civic Education": "D7"
+        }
+    },
+    {
+        "student_id": "S03",
+        "description": "Insufficient academic qualifications",
+        "country": "Nigeria",
+        "credential_type": "WAEC",
+        "record_complete": true,
+        "academic_results": {
+            "Mathematics": "F9",
+            "English Language": "D7",
+            "Physics": "E8",
+            "Chemistry": "D7",
+            "Biology": "F9",
+            "Economics": "E8",
+            "Geography": "C6",
+            "Civic Education": "C5"
+        }
+    },
+    {
+        "student_id": "S04",
+        "description": "Incomplete record with missing Mathematics",
+        "country": "Nigeria",
+        "credential_type": "WAEC",
+        "record_complete": false,
+        "academic_results": {
+            "English Language": "B2",
+            "Physics": "B3",
+            "Chemistry": "B2",
+            "Biology": "A1",
+            "Economics": "B3",
+            "Geography": "B2"
+        }
+    },
+    {
+        "student_id": "S05",
+        "description": "Strong overall qualifications with failed Physics",
+        "country": "Nigeria",
+        "credential_type": "WAEC",
+        "record_complete": true,
+        "academic_results": {
+            "Mathematics": "B2",
+            "English Language": "C4",
+            "Physics": "F9",
+            "Chemistry": "B3",
+            "Biology": "C5",
+            "Economics": "B2",
+            "Geography": "B3",
+            "Civic Education": "A1"
+        }
+    },
+    {
+        "student_id": "S06",
+        "description": "Highly incomplete academic record",
+        "country": "Nigeria",
+        "credential_type": "WAEC",
+        "record_complete": false,
+        "academic_results": {
+            "Mathematics": "A1"
+        }
+    }
+]

@@ -1,0 +1,10 @@
+{
+  "scope": "Controlled production service integration; database I/O replaced; AI and discovery disabled",
+  "profiles": 6,
+  "cases": 30,
+  "criterion_correct": 29,
+  "academic_correct": 29,
+  "source_preserved": 30,
+  "no_admission_overclaim": 30,
+  "profiles_passing_structural_checks": 6
+}

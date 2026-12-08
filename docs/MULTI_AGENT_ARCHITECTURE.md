@@ -70,7 +70,18 @@ The resulting `ProgramRecommendationResponse` is passed to `run_multi_agent_work
 - The recommendation object containing evidence and statuses
 - `use_ai=False` in the current database-backed service call
 
-LangGraph coordinates academic matching, university fit and financial aid stages. The stages enrich the recommendation with their respective outputs; the service subsequently reads the completed response. Prior database response traces expose `executed_agents` as `academic_matching`, `university_fit`, and `financial_aid`. The precise internal state type and edge declarations should be confirmed against the current `app/ai/workflows/multi_agent_graph.py` before describing them verbatim.
+LangGraph coordinates academic matching, university fit and financial aid stages. The stages enrich the recommendation with their respective outputs; the service subsequently reads the completed response. Prior database response traces expose `executed_agents` as `academic_matching`, `university_fit`, and `financial_aid`. The current graph source confirms that the state is typed as `MultiAgentState`. The entry point constructs an initial state with eight keys: `university`, `program`, `student_country`, `academic_results`, `preferences`, `recommendation`, `use_ai`, and `executed_agents` (initially empty). It invokes the compiled graph and returns `result["recommendation"]`. The declared graph uses fixed directed edges, not conditional routing:
+
+```mermaid
+flowchart TD
+    A[START] --> B[academic_agent]
+    B --> C[university_fit_agent]
+    C --> D[financial_aid_agent]
+    D --> E[finalize]
+    E --> F[END]
+```
+
+`build_multi_agent_graph()` creates `StateGraph(MultiAgentState)`, registers the three specialized agents and the finalization node, adds the edges and compiles the graph. This is a sequential, state-mediated workflow; the agents do not exchange free-form messages. The live traces for all 18 recommendations record the same three agent stages in order. The finalization node is registered as `finalize` and invokes `finalize_recommendation`; it is not separately listed in the returned executed-agent trace. The node implementations and full type declaration were not supplied, so this documents the initial state and graph structure without assuming undocumented internal state updates.
 
 **Important distinction:** the current database-backed production path intentionally disables AI calls in this graph invocation. The graph is an orchestration mechanism, not evidence that an LLM generated every recommendation.
 
@@ -162,7 +173,7 @@ The comparison used Groq with `qwen/qwen3.8-27b`. A conservative single-reviewer
 
 The separate production discovery experiment returned 30 programs across 10 majors after retries. Final independent source review confirmed the existence and subject relevance of all 30 returned programs, with one related specialization and source/modality caveats. This does not establish individual eligibility or discovery recall.
 
-The live database service integration completed six synthetic profile requests, returning three Computer Science programs for each (18 total), and financial payloads were present for all. This confirms execution, not academic correctness, affordability accuracy or full browser/API end-to-end validation. The generated live response file must be reviewed against the actual stored criteria before calculating accuracy.
+The live database service integration completed six synthetic profile requests, returning three Computer Science programs for each (18 total), and financial payloads were present for all. Independent review of the returned records against the official UIUC, WVU and WKU requirements found 17/18 (94.4%) program-level academic statuses correct and 23/24 (95.8%) returned subject/aggregate assessment records correct. The 24 assessment records count UIUC's combined mathematics duration/course-level item as one. All 18 returned the expected major, preserved academic source links and reported the three agents in order. The one error was S03 at WKU: its complete synthetic record contains only two qualifying credits, but completeness was not conveyed to the matcher, so it returned UNKNOWN instead of NOT_SATISFIED. The same mismatch occurred in the controlled comparison. These are criterion-level and recorded-requirement integration results, not observed admission outcomes. The integration bypassed HTTP/frontend and injected synthetic grades into the live service; finance payload presence does not establish affordability accuracy. See live_recommendation_audit.csv and live_assessment_audit.csv for case-level evidence.
 
 ### Verification boundaries
 
@@ -195,4 +206,4 @@ The live database service integration completed six synthetic profile requests, 
 | `app/ai/client.py` and `app/ai/generation.py` | Provider configuration, generation and bounded retries |
 | `app/experiments/evaluation/` | Comparative, discovery and recommendation evaluations |
 
-**Documentation basis:** current supplied recommendation/discovery service source, GVR helper and comparison runner, previous architecture handoff, prior response traces and reported experiment logs. Exact graph node names, shared-state declarations and routes are pending the latest graph source. The diagrams describe observed orchestration and data flow rather than claiming all agents execute in one graph.
+**Documentation basis:** current supplied recommendation/discovery service source, GVR helper and comparison runner, previous architecture handoff, prior response traces and reported experiment logs. The supplied current multi_agent_graph.py confirms the named nodes, initial-state fields and sequential edges; full node implementations and state type declaration were not supplied. The diagrams describe observed orchestration and data flow rather than claiming all agents execute in one graph.

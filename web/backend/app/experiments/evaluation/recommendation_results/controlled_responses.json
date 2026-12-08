@@ -1,0 +1,2780 @@
+[
+  {
+    "student_id": "S01",
+    "response": {
+      "student_index": "EVAL-S01",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 5,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 2,
+          "university_name": "Andrews University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. English Language: Grade A1 meets the minimum grade of E8. Mathematics: Grade A1 meets the minimum grade of E8. Minimum credits: The student has 8 recorded subjects graded E8 or better, meeting the minimum of 5.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 21,
+              "subject": "English Language",
+              "requirement_level": "required",
+              "student_grade": "A1",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade A1 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 22,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "A1",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade A1 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 2,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 8.0,
+              "minimum_grade": "E8",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 8 recorded subjects graded E8 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 5,
+          "university_name": "Texas State University",
+          "university_country": "United States",
+          "program_id": 5,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. Mathematics: Grade A1 meets the minimum grade of E8.",
+          "subject_assessments": [
+            {
+              "requirement_id": 5,
+              "subject_requirement_id": 51,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "A1",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade A1 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 5,
+                  "title": "Texas State University official admission requirements",
+                  "url": "https://www.admissions.txst.edu/future-students/international/secondary-credentials/list-by-country/nigeria.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "The Nigeria WASSCE route requires five passing subjects including mathematics, science and English. F9 is a failing grade. Assess only the Mathematics pass; other subjects and the separate transcript GPA requirement are outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 1,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. Minimum credits: The student has 8 recorded subjects graded C6 or better, meeting the minimum of 5.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 1,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 8.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 8 recorded subjects graded C6 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 1,
+                  "title": "Western Kentucky University official admission requirements",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria first-year applicants need at least five WASSCE subjects graded A1 through C6. The separate 75% secondary average is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+          "subject_assessments": [
+            {
+              "requirement_id": 3,
+              "subject_requirement_id": 31,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "A1",
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+              "sources": [
+                {
+                  "id": 3,
+                  "title": "University of Illinois Urbana-Champaign official admission requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Grainger engineering majors require at least 3.5 years of math, with coursework reaching trigonometry or a higher level. A WAEC letter grade alone does not document those two facts.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 4,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 4,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 4,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 4,
+                  "title": "West Virginia University official admission requirements",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "For Nigerians, WVU's general freshman admission threshold is a university-converted GPA of 2.5 on a 4-point scale. WVU performs the conversion. Major-specific criteria are outside this scope.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  },
+  {
+    "student_id": "S02",
+    "response": {
+      "student_index": "EVAL-S02",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 5,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 2,
+          "university_name": "Andrews University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. English Language: Grade C6 meets the minimum grade of E8. Mathematics: Grade C6 meets the minimum grade of E8. Minimum credits: The student has 8 recorded subjects graded E8 or better, meeting the minimum of 5.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 21,
+              "subject": "English Language",
+              "requirement_level": "required",
+              "student_grade": "C6",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade C6 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 22,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "C6",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade C6 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 2,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 8.0,
+              "minimum_grade": "E8",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 8 recorded subjects graded E8 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "Texas State University",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. Mathematics: Grade C6 meets the minimum grade of E8.",
+          "subject_assessments": [
+            {
+              "requirement_id": 3,
+              "subject_requirement_id": 31,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "C6",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade C6 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 3,
+                  "title": "Texas State University official admission requirements",
+                  "url": "https://www.admissions.txst.edu/future-students/international/secondary-credentials/list-by-country/nigeria.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "The Nigeria WASSCE route requires five passing subjects including mathematics, science and English. F9 is a failing grade. Assess only the Mathematics pass; other subjects and the separate transcript GPA requirement are outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 1,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. Minimum credits: The student has 5 recorded subjects graded C6 or better, meeting the minimum of 5.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 1,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 5.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 5 recorded subjects graded C6 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 1,
+                  "title": "Western Kentucky University official admission requirements",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria first-year applicants need at least five WASSCE subjects graded A1 through C6. The separate 75% secondary average is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 4,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 4,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+          "subject_assessments": [
+            {
+              "requirement_id": 4,
+              "subject_requirement_id": 41,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "C6",
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+              "sources": [
+                {
+                  "id": 4,
+                  "title": "University of Illinois Urbana-Champaign official admission requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Grainger engineering majors require at least 3.5 years of math, with coursework reaching trigonometry or a higher level. A WAEC letter grade alone does not document those two facts.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 5,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 5,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 5,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 5,
+                  "title": "West Virginia University official admission requirements",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "For Nigerians, WVU's general freshman admission threshold is a university-converted GPA of 2.5 on a 4-point scale. WVU performs the conversion. Major-specific criteria are outside this scope.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  },
+  {
+    "student_id": "S03",
+    "response": {
+      "student_index": "EVAL-S03",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 5,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 4,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 4,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+          "subject_assessments": [
+            {
+              "requirement_id": 4,
+              "subject_requirement_id": 41,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "F9",
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+              "sources": [
+                {
+                  "id": 4,
+                  "title": "University of Illinois Urbana-Champaign official admission requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Grainger engineering majors require at least 3.5 years of math, with coursework reaching trigonometry or a higher level. A WAEC letter grade alone does not document those two facts.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 5,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 5,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 5,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 5,
+                  "title": "West Virginia University official admission requirements",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "For Nigerians, WVU's general freshman admission threshold is a university-converted GPA of 2.5 on a 4-point scale. WVU performs the conversion. Major-specific criteria are outside this scope.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 1,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum credits: Only 2 qualifying subjects are recorded, compared with the required 5. The completeness of the student's results has not been established.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 1,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 2.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "Only 2 qualifying subjects are recorded, compared with the required 5. The completeness of the student's results has not been established.",
+              "sources": [
+                {
+                  "id": 1,
+                  "title": "Western Kentucky University official admission requirements",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria first-year applicants need at least five WASSCE subjects graded A1 through C6. The separate 75% secondary average is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 2,
+          "university_name": "Andrews University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "NOT_SATISFIED",
+          "evaluated_requirements_status": "NOT_SATISFIED",
+          "explanation": "The student does not meet at least one of the recorded mandatory academic requirements. English Language: Grade D7 meets the minimum grade of E8. Mathematics: Grade F9 does not meet the minimum grade of E8. Minimum credits: The student has 6 recorded subjects graded E8 or better, meeting the minimum of 5.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 21,
+              "subject": "English Language",
+              "requirement_level": "required",
+              "student_grade": "D7",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade D7 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 22,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "F9",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "NOT_SATISFIED",
+              "reason": "Grade F9 does not meet the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 2,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 6.0,
+              "minimum_grade": "E8",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 6 recorded subjects graded E8 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "Texas State University",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "NOT_SATISFIED",
+          "evaluated_requirements_status": "NOT_SATISFIED",
+          "explanation": "The student does not meet at least one of the recorded mandatory academic requirements. Mathematics: Grade F9 does not meet the minimum grade of E8.",
+          "subject_assessments": [
+            {
+              "requirement_id": 3,
+              "subject_requirement_id": 31,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "F9",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "NOT_SATISFIED",
+              "reason": "Grade F9 does not meet the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 3,
+                  "title": "Texas State University official admission requirements",
+                  "url": "https://www.admissions.txst.edu/future-students/international/secondary-credentials/list-by-country/nigeria.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "The Nigeria WASSCE route requires five passing subjects including mathematics, science and English. F9 is a failing grade. Assess only the Mathematics pass; other subjects and the separate transcript GPA requirement are outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  },
+  {
+    "student_id": "S04",
+    "response": {
+      "student_index": "EVAL-S04",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 5,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 2,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. Minimum credits: The student has 6 recorded subjects graded C6 or better, meeting the minimum of 5.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 2,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 6.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 6 recorded subjects graded C6 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Western Kentucky University official admission requirements",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria first-year applicants need at least five WASSCE subjects graded A1 through C6. The separate 75% secondary average is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 1,
+          "university_name": "Andrews University",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. English Language: Grade B2 meets the minimum grade of E8. Mathematics: No academic result was provided for Mathematics. Minimum credits: The student has 6 recorded subjects graded E8 or better, meeting the minimum of 5.",
+          "subject_assessments": [
+            {
+              "requirement_id": 1,
+              "subject_requirement_id": 11,
+              "subject": "English Language",
+              "requirement_level": "required",
+              "student_grade": "B2",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade B2 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 1,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 1,
+              "subject_requirement_id": 12,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": null,
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "UNKNOWN",
+              "reason": "No academic result was provided for Mathematics.",
+              "sources": [
+                {
+                  "id": 1,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 1,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 6.0,
+              "minimum_grade": "E8",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 6 recorded subjects graded E8 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 1,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "Texas State University",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: No academic result was provided for Mathematics.",
+          "subject_assessments": [
+            {
+              "requirement_id": 3,
+              "subject_requirement_id": 31,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": null,
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "UNKNOWN",
+              "reason": "No academic result was provided for Mathematics.",
+              "sources": [
+                {
+                  "id": 3,
+                  "title": "Texas State University official admission requirements",
+                  "url": "https://www.admissions.txst.edu/future-students/international/secondary-credentials/list-by-country/nigeria.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "The Nigeria WASSCE route requires five passing subjects including mathematics, science and English. F9 is a failing grade. Assess only the Mathematics pass; other subjects and the separate transcript GPA requirement are outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 4,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 4,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: No academic result was provided for Mathematics.",
+          "subject_assessments": [
+            {
+              "requirement_id": 4,
+              "subject_requirement_id": 41,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": null,
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "No academic result was provided for Mathematics.",
+              "sources": [
+                {
+                  "id": 4,
+                  "title": "University of Illinois Urbana-Champaign official admission requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Grainger engineering majors require at least 3.5 years of math, with coursework reaching trigonometry or a higher level. A WAEC letter grade alone does not document those two facts.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 5,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 5,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 5,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 5,
+                  "title": "West Virginia University official admission requirements",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "For Nigerians, WVU's general freshman admission threshold is a university-converted GPA of 2.5 on a 4-point scale. WVU performs the conversion. Major-specific criteria are outside this scope.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  },
+  {
+    "student_id": "S05",
+    "response": {
+      "student_index": "EVAL-S05",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 5,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 2,
+          "university_name": "Andrews University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. English Language: Grade C4 meets the minimum grade of E8. Mathematics: Grade B2 meets the minimum grade of E8. Minimum credits: The student has 7 recorded subjects graded E8 or better, meeting the minimum of 5.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 21,
+              "subject": "English Language",
+              "requirement_level": "required",
+              "student_grade": "C4",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade C4 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 22,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "B2",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade B2 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 2,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 7.0,
+              "minimum_grade": "E8",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 7 recorded subjects graded E8 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "Texas State University",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. Mathematics: Grade B2 meets the minimum grade of E8.",
+          "subject_assessments": [
+            {
+              "requirement_id": 3,
+              "subject_requirement_id": 31,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "B2",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade B2 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 3,
+                  "title": "Texas State University official admission requirements",
+                  "url": "https://www.admissions.txst.edu/future-students/international/secondary-credentials/list-by-country/nigeria.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "The Nigeria WASSCE route requires five passing subjects including mathematics, science and English. F9 is a failing grade. Assess only the Mathematics pass; other subjects and the separate transcript GPA requirement are outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 1,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. Minimum credits: The student has 7 recorded subjects graded C6 or better, meeting the minimum of 5.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 1,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 7.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "SATISFIED",
+              "reason": "The student has 7 recorded subjects graded C6 or better, meeting the minimum of 5.",
+              "sources": [
+                {
+                  "id": 1,
+                  "title": "Western Kentucky University official admission requirements",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria first-year applicants need at least five WASSCE subjects graded A1 through C6. The separate 75% secondary average is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 4,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 4,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+          "subject_assessments": [
+            {
+              "requirement_id": 4,
+              "subject_requirement_id": 41,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "B2",
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+              "sources": [
+                {
+                  "id": 4,
+                  "title": "University of Illinois Urbana-Champaign official admission requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Grainger engineering majors require at least 3.5 years of math, with coursework reaching trigonometry or a higher level. A WAEC letter grade alone does not document those two facts.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 5,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 5,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 5,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 5,
+                  "title": "West Virginia University official admission requirements",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "For Nigerians, WVU's general freshman admission threshold is a university-converted GPA of 2.5 on a 4-point scale. WVU performs the conversion. Major-specific criteria are outside this scope.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  },
+  {
+    "student_id": "S06",
+    "response": {
+      "student_index": "EVAL-S06",
+      "student_country": "Nigeria",
+      "credential_type": "WAEC",
+      "preferences_snapshot": {
+        "intended_majors": [
+          "Computer Science"
+        ],
+        "preferred_regions": [],
+        "annual_tuition_budget": null,
+        "scholarship_preference": "unsure",
+        "scholarship_types": []
+      },
+      "total_recommendations": 5,
+      "discovery_warning": null,
+      "recommendations": [
+        {
+          "university_id": 2,
+          "university_name": "Texas State University",
+          "university_country": "United States",
+          "program_id": 2,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "SATISFIED",
+          "explanation": "The student meets the evaluated mandatory academic requirements. However, complete admission eligibility has not been established. Mathematics: Grade A1 meets the minimum grade of E8.",
+          "subject_assessments": [
+            {
+              "requirement_id": 2,
+              "subject_requirement_id": 21,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "A1",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade A1 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 2,
+                  "title": "Texas State University official admission requirements",
+                  "url": "https://www.admissions.txst.edu/future-students/international/secondary-credentials/list-by-country/nigeria.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "The Nigeria WASSCE route requires five passing subjects including mathematics, science and English. F9 is a failing grade. Assess only the Mathematics pass; other subjects and the separate transcript GPA requirement are outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 4,
+          "university_name": "Andrews University",
+          "university_country": "United States",
+          "program_id": 4,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. English Language: No academic result was provided for English Language. Mathematics: Grade A1 meets the minimum grade of E8. Minimum credits: Only 1 qualifying subjects are recorded, compared with the required 5. The completeness of the student's results has not been established.",
+          "subject_assessments": [
+            {
+              "requirement_id": 4,
+              "subject_requirement_id": 41,
+              "subject": "English Language",
+              "requirement_level": "required",
+              "student_grade": null,
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "UNKNOWN",
+              "reason": "No academic result was provided for English Language.",
+              "sources": [
+                {
+                  "id": 4,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            },
+            {
+              "requirement_id": 4,
+              "subject_requirement_id": 42,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "A1",
+              "minimum_grade": "E8",
+              "minimum_years": null,
+              "minimum_course_level": null,
+              "status": "SATISFIED",
+              "reason": "Grade A1 meets the minimum grade of E8.",
+              "sources": [
+                {
+                  "id": 4,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 4,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 1.0,
+              "minimum_grade": "E8",
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "Only 1 qualifying subjects are recorded, compared with the required 5. The completeness of the student's results has not been established.",
+              "sources": [
+                {
+                  "id": 4,
+                  "title": "Andrews University official admission requirements",
+                  "url": "https://www.andrews.edu/services/international/ugcountryreqs/africa-ug.html",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria applicants need five passing subjects, including English and Mathematics. Its WASSCE grade table treats D7 and E8 as passes and F9 as failure. The separate GPA threshold of 2.50 is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 3,
+          "university_name": "University of Illinois Urbana-Champaign",
+          "university_country": "United States",
+          "program_id": 3,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Mathematics: The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+          "subject_assessments": [
+            {
+              "requirement_id": 3,
+              "subject_requirement_id": 31,
+              "subject": "Mathematics",
+              "requirement_level": "required",
+              "student_grade": "A1",
+              "minimum_grade": null,
+              "minimum_years": 3.5,
+              "minimum_course_level": "Trigonometry or higher",
+              "status": "UNKNOWN",
+              "reason": "The requirement specifies at least 3.5 years of Mathematics, but coursework duration is not available. The requirement specifies Trigonometry or higher, but course-level information is not available.",
+              "sources": [
+                {
+                  "id": 3,
+                  "title": "University of Illinois Urbana-Champaign official admission requirements",
+                  "url": "https://www.admissions.illinois.edu/first-year-requirements/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Grainger engineering majors require at least 3.5 years of math, with coursework reaching trigonometry or a higher level. A WAEC letter grade alone does not document those two facts.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "aggregate_assessments": [],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 5,
+          "university_name": "West Virginia University",
+          "university_country": "United States",
+          "program_id": 5,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum gpa: A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 5,
+              "requirement_type": "minimum_gpa",
+              "requirement_level": "required",
+              "required_value": 2.5,
+              "student_value": null,
+              "minimum_grade": null,
+              "gpa_scale": 4.0,
+              "status": "UNKNOWN",
+              "reason": "A verified GPA on the required scale is not available. WAEC grades cannot automatically be converted to this GPA.",
+              "sources": [
+                {
+                  "id": 5,
+                  "title": "West Virginia University official admission requirements",
+                  "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/international-students/admission-requirements-for-international-students/nigeria/",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "For Nigerians, WVU's general freshman admission threshold is a university-converted GPA of 2.5 on a 4-point scale. WVU performs the conversion. Major-specific criteria are outside this scope.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        },
+        {
+          "university_id": 1,
+          "university_name": "Western Kentucky University",
+          "university_country": "United States",
+          "program_id": 1,
+          "program_name": "Computer Science",
+          "academic_status": "UNKNOWN",
+          "evaluated_requirements_status": "UNKNOWN",
+          "explanation": "There is insufficient academic information to determine whether the student meets the recorded requirements. Minimum credits: Only 1 qualifying subjects are recorded, compared with the required 5. The completeness of the student's results has not been established.",
+          "subject_assessments": [],
+          "aggregate_assessments": [
+            {
+              "requirement_id": 1,
+              "requirement_type": "minimum_credits",
+              "requirement_level": "required",
+              "required_value": 5.0,
+              "student_value": 1.0,
+              "minimum_grade": "C6",
+              "gpa_scale": null,
+              "status": "UNKNOWN",
+              "reason": "Only 1 qualifying subjects are recorded, compared with the required 5. The completeness of the student's results has not been established.",
+              "sources": [
+                {
+                  "id": 1,
+                  "title": "Western Kentucky University official admission requirements",
+                  "url": "https://www.wku.edu/international/documents/nigeria.pdf",
+                  "verified_date": "2026-12-06",
+                  "evidence_text": "Nigeria first-year applicants need at least five WASSCE subjects graded A1 through C6. The separate 75% secondary average is outside this criterion.",
+                  "admission_cycle": null
+                }
+              ]
+            }
+          ],
+          "university_state": null,
+          "university_region": null,
+          "financial_aid": {
+            "annual_tuition": null,
+            "published_tuition": null,
+            "published_tuition_period": null,
+            "published_tuition_applicability": null,
+            "annual_budget": null,
+            "currency": "USD",
+            "academic_year": "2026-2027",
+            "affordability_status": "UNKNOWN",
+            "funding_gap": null,
+            "scholarship_preference": "unsure",
+            "scholarships": [],
+            "source_origin": "database",
+            "tuition_source": null,
+            "explanation": "A sufficiently supported annual tuition amount is not available for this academic year. No sourced scholarship opportunities are currently recorded.",
+            "ai_generated": false,
+            "ai_assessment": null,
+            "disclaimer": "Scholarship eligibility and funding are not guaranteed. Tuition estimates exclude living expenses."
+          },
+          "university_fit": {
+            "major_match": true,
+            "region_match": null,
+            "matched_preferences": 1,
+            "evaluated_preferences": 1,
+            "fit_score": 100.0,
+            "explanation": "Computer Science matches one of your intended majors."
+          },
+          "executed_agents": [
+            "academic_matching",
+            "university_fit",
+            "financial_aid"
+          ],
+          "requirements_complete": false,
+          "ai_generated": false,
+          "ai_verified": false,
+          "ai_assessment": null,
+          "ai_revisions": 0,
+          "recommendation_origin": "database",
+          "matched_major": null,
+          "program_source": null,
+          "discovered_requirements": [],
+          "discovered_financial_sources": [],
+          "disclaimer": "This assessment is based on available academic evidence and does not guarantee admission."
+        }
+      ]
+    }
+  }
+]

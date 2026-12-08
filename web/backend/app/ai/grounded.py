@@ -13,7 +13,8 @@ def get_grounded_assessment(
     results_text = "\n".join(academic_results)
 
     prompt = f"""
-You are evaluating a student's academic preparation for a university program.
+You are evaluating a student's academic preparation
+for a university program.
 
 STUDENT:
 Country: {student_country}
@@ -31,12 +32,20 @@ VERIFIED ADMISSION REQUIREMENTS:
 Instructions:
 - Use only the verified requirements provided above.
 - Do not invent additional admission requirements.
+- Do not invent credential equivalencies.
 - Do not assume that WAEC grades are equivalent to US coursework years.
-- If the available information is insufficient, explicitly say UNKNOWN.
 - Explain which requirements can and cannot be verified.
 - Do not confuse academic matching with an admission guarantee.
 
-Provide a brief assessment.
+Use the following status definitions:
+- SATISFIED: The available qualifications meet the assessed requirements.
+- NOT_SATISFIED: At least one assessed requirement is not met.
+- UNKNOWN: There is insufficient information to determine whether the requirements are met.
+
+Return exactly one evaluation status using this format:
+
+Evaluation Status: <SATISFIED, NOT_SATISFIED, or UNKNOWN>
+Explanation: Briefly explain the decision.
 """
 
     return generate_text(prompt)

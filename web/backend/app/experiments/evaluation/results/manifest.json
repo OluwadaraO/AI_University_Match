@@ -1,0 +1,6 @@
+{
+  "benchmark_version": 1,
+  "case_hash": "afe0dc122b463938383151268a4f251eaefb9346fca3e80ac89873d08bcaf751",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b"
+}
